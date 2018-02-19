@@ -5,7 +5,7 @@
 * Rolando Carrasco
 * Sven Bernhardt
 * Phil Wilkins (chair)
-# # Apologies
+# Apologies
 * Danilo Schmiedel
 * Luis Weir
 * Tortsen Winterberg
